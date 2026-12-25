@@ -1,3 +1,5 @@
+> **This paper has moved** to https://github.com/Ruwad-io/papers/tree/main/tropical-spanning-trees. This repository is kept as a read-only archive.
+
 # Spanning trees are exponentially hard for tropical circuits with scalar gates
 
 **Sameh Mohamed** — Ruwad, Paris, France — abonur@ruwad.io
